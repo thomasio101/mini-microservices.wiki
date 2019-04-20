@@ -5,7 +5,7 @@ To can add a service by adding it to `services.json`, it has to be structured as
 "<YOUR SERVICE'S NAME>": {
     "path": "<THE PATH TO THE JS FILE OR THE NAME OF THE MODULE>",
     "dependencies": [
-        "<INSERT>","<YOUR>","<SERVICE'S>","DEPENDENCIES'","NAMES"
+        "<INSERT>","<YOUR>","<SERVICE'S>","<DEPENDENCIES'>","<NAMES>"
     ]
 }
 ```
